@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript (Parte 02)</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+
+    <form id="meuFormulario">
+        <label for="nome">Nome: </label>
+        <input type="text" id="nome" placeholder="Digite seu nome">
+        <br><br>
+        <button type="submit">Enviar</button>
+        <br><br><br><br>
+    </form>
+
+    <form id="formEmail">
+        <label for="email">E-mail:</label>
+        <input type="text" id="email" placeholder="Digite seu e-mail">
+        <br>
+        <span id="erroEmail" style="color: red;"></span>
+        <br>
+        <button type="submit">Verificar</button>
+        <br><br><br><br>
+    </form>
+
+    <form id="formSenha">
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" placeholder="Digite sua senha">
+        <br><br>
+        <label for="confirmarSenha">Confirmar Senha:</label>
+        <input type="password" id="confirmarSenha" placeholder="Confirme sua senha">
+        <br>
+        <span id="erroSenha" style="color: red;"></span>
+        <br>
+        <button type="submit">Verificar Senha</button>
+        <br><br><br><br>
+    </form>
+
+    <form id="formComentario">
+        <label for="comentario">Comentário:</label>
+        <br>
+        <textarea id="comentario" rows="5" cols="40" placeholder="Digite seu comentário (máx. 200 caracteres)" maxlength="200"></textarea>
+        <br>
+        <span id="contador">200 caracteres restantes</span>
+        <br><br>
+        <button type="submit">Enviar Comentário</button>
+    </form>
+</body>
+<script src="formulario.js"></script>
+</html>
+

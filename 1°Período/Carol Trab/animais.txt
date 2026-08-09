@@ -1,0 +1,18 @@
+Id: 1411
+Nome: rex
+Espécie: cão
+Raça: cachorro
+Idade: 19
+Estado de saude: good
+Data de chegada: 21/11/2025
+Comportamento: bom
+
+Id: 9263
+Nome: max
+Espécie: dog
+Raça: cão
+Idade: 11
+Estado de saude: good
+Data de chegada: 22/11/2025
+Comportamento: good good
+

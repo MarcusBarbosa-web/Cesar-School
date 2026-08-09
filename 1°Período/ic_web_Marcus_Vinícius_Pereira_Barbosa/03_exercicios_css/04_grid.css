@@ -1,0 +1,45 @@
+header{
+    background-color: yellow;
+    text-align: center;
+    font-size: 30px;
+}
+
+nav{
+    background-color: aquamarine;
+    text-align: right;
+    padding: 10px;
+}
+
+main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.title, .subtitle {
+    background-color: coral;
+    grid-column: 1/4;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    text-align: center;
+    height: 100%;
+    line-height: 100px;
+}
+
+img{
+    width: 100%;
+}
+
+article{
+    background-color: greenyellow;
+    padding: 10px;
+}
+
+footer{
+    background-color: blueviolet;
+    text-align: right;
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+}

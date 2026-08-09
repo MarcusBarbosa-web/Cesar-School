@@ -1,0 +1,52 @@
+header {
+    text-align: center;
+    background-color: yellow;
+    font-size: xx-large;
+    font-weight: bold;
+    padding: 20px;
+    margin: 0;
+}
+
+nav {
+    text-align: right;
+    background-color: aquamarine;
+    padding: 20px;
+    margin: 0;
+}
+
+.title {
+    text-align: center;
+    background-color: chocolate;
+    padding: 20px;
+    margin: 0;
+}
+
+.subtitle {
+    text-align: center;
+    background-color: chocolate;
+    padding: 20px;
+    margin: 0;
+}
+
+main {
+    background-color: chartreuse;
+    padding: 20px;
+}
+
+
+article {
+    display: inline-block;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    border-radius: 5px;
+    margin: 0 1%;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: blueviolet;
+    text-align: right;
+    padding: 20px;
+}

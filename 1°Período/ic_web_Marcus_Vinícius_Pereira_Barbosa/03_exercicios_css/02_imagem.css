@@ -1,0 +1,8 @@
+.fiapo{
+    background-image: url(fiapo_manga.jpg);
+    width: 600px;
+    height: 400px;
+  background-size: cover;                      
+  background-repeat: no-repeat;
+  background-position: center;
+}
