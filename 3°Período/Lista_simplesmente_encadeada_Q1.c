@@ -26,7 +26,6 @@ void adicionar_no(node **head, int valor){
     node *aux = *head;
     while(aux->next != NULL){
         aux = aux->next;
-
     }
     aux->next = novo;
 }
@@ -44,7 +43,6 @@ void printar_no(node *head){
         aux = aux->next;
     }
     printf("\n");
-
 }
 
 void remove_primeiro(node **head){
@@ -58,40 +56,30 @@ void remove_primeiro(node **head){
     free(aux);
 }
 
-void remover_por_indice(node **head, int indice){
+void remover_valor(node **head, int valor){
 
     if(*head == NULL){
-        printf("Lista vazia\n");
-        return;
-    }
-
-    if(indice < 0){
-        printf("O índice não pode ser um valor negativo\n");
-        return;
-    }
-
-    if(indice == 0){
-        node *aux = *head;
-        *head = (*head)->next;
-        free(aux);
         return;
     }
 
     node *anterior = *head;
     node *atual = anterior->next;
-    int posicao_atual = 1;
 
-    while(atual != NULL){
-        if(posicao_atual == indice){
-            anterior->next = atual->next;
-            free(atual);
-            return;
+    if((*head)->value == valor){
+        node *aux = *head;
+        *head = (*head)->next;
+        free(aux);
+    }else{
+        while(atual != NULL){
+            if(atual->value == valor){
+                anterior->next = atual->next;
+                free(atual);
+                return;
+            }
+            anterior = atual;
+            atual = anterior->next;
         }
-        anterior = atual;
-        atual = anterior->next;
-        posicao_atual++;
     }
-    printf("O Índice está fora do tamanho da lista\n");
 }
 
 void liberacao_de_memoria(node *head){
@@ -106,11 +94,10 @@ void liberacao_de_memoria(node *head){
 int main(){
     node *head = NULL;
     int n;
+    int a=0, b=1, proximo;
 
     printf("Qual o tamanho da lista? ");
     scanf("%d", &n);
-
-    int a=0, b=1, proximo;
 
     for (int i=0; i<n; i++){
         if(i==0){
@@ -134,21 +121,21 @@ int main(){
     printar_no(head);
 
     char letra;
-    int indice_remocao;
+    int valor_remocao;
 
     printf("Deseja remover algum valor? ");
     scanf(" %c", &letra);
 
     while(letra == 's' || letra == 'S'){
-        printf("Escolha o indice do valor que deseja remover: ");
-        scanf(" %d", &indice_remocao);
-        remover_por_indice(&head, indice_remocao);
+        printf("Escolha o valor a ser removido: ");
+        scanf(" %d", &valor_remocao);
+        remover_valor(&head, valor_remocao);
 
         printf("Deseja remover algum valor? ");
         scanf(" %c", &letra);
     }
 
-    printf("Valores depois de todas as alterações: ");
+    printf("Valores depois de todas as alteracoes: ");
     printar_no(head);
 
     liberacao_de_memoria(head);
