@@ -1,0 +1,38 @@
+package br.edu.cs.poo.astros.estrelas;
+import br.edu.cs.poo.astros.Astro;
+
+public class Estrela extends Astro{
+	
+	public static final float DISTANCIA_TERRA_SOL = 150000000.0f;
+	private double distanciaTerra;
+	
+	public Estrela (long identificador, String denominacao, double distanciaTerra) {
+		super(identificador, denominacao);
+		this.distanciaTerra = distanciaTerra;
+	}
+	
+	protected double getDistanciaTerra() {
+		return distanciaTerra;
+	}
+	protected void setDistanciaTerra(double distanciaTerra){
+		this.distanciaTerra = distanciaTerra;
+	}
+	
+	protected EstrelaSol[] calcularDistancias (Estrela[] estrelas, float[] angulosCorrelatos){
+		
+		if(estrelas == null || angulosCorrelatos == null || estrelas.length != angulosCorrelatos.length) {
+			return null;
+		}
+		
+		if(estrelas.length == 0 && angulosCorrelatos.length == 0) {
+			return new EstrelaSol[0];
+		}
+		
+		EstrelaSol[] ret = new EstrelaSol[estrelas.length];
+		for (int i=0; i<estrelas.length; i++) {
+			
+			double raiz_quadrada = Math.sqrt( this.distanciaTerra * this.distanciaTerra + estrelas[i].distanciaTerra * estrelas[i].distanciaTerra - 2 * estrelas[i].distanciaTerra * this.distanciaTerra * Math.cos(angulosCorrelatos[i]) );
+		}
+		ret raiz_quadrada;
+	}
+}

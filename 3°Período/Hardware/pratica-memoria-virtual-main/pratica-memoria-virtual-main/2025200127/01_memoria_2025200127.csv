@@ -1,0 +1,2 @@
+id,so,so_versao,arquitetura,cpu,nucleos_logicos,ram_total_mb,tamanho_pagina_bytes,python,data_hora,script,parametros,ram_disponivel_mb,ram_livre_mb,swap_total_mb,swap_usado_mb,especificacao_ram,clock_real_mhz,latencia_ns,vazao_gb_s_por_canal
+2025200127,Windows,Windows 11 (10.0.22631),AMD64,AMD Ryzen 5 2500U with Radeon Vega Mobile Gfx,8,23453,4096,3.14.3,2026-11-10T09:05:29,01_inspecionar_memoria,mts=2400.0 cl=16.0,16656,16656,1472,0,8GB 2667MT/s (configurada 2400); 16GB 3200MT/s (configurada 2400),1200.0,13.333333,19.2

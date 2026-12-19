@@ -1,0 +1,26 @@
+package br.edu.cs.poo.astros.estrelas;
+
+public class Estrela extends Astro{
+	
+	public static final Double DISTANCIA_TERRA_SOL = 150000000.0;
+	private long distanciaTerra;
+	
+	protected Estrela (long distanciaTerra) {
+		this.distanciaTerra = distanciaTerra;
+	}
+	
+	private EstrelaSol[i] calcularDistancias (String Estrela[i], Double angulosCorrelatos[i]){
+		for (int i=0; i<n; i++) {
+			if(Estrela == NULL || angulosCorrelatos == NULL || Estrela == String[angulosCorrelatos]) {
+				return NULL;
+			}
+			
+			if(Estela[i] == NULL && angulosCorrelatos[i] == NULL) {
+				return EstrelaSol[NULL];
+			}
+			
+			Long RAIZ_QUADRADA = RAIZ_QUADRADA( this.distanciaTerra * this.distanciaTerra + estrelas[i].distanciaTerra * this.distanciaTerra - 2 * estrelas[i].distanciaTerra * this.distanciaTerra * COS(angulosCorrelatos[i]) );
+		}
+		return RAIZ_QUADRADA;
+	}
+}

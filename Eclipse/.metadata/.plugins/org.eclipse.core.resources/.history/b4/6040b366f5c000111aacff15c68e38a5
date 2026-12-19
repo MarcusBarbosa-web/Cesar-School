@@ -1,0 +1,12 @@
+package br.edu.cs.poo.astros;
+
+public class Astro {
+
+	private Long identificador;
+	private String denominacao;
+	
+	public Astro (Long identificador, String denominacao) {
+		this.identificador = identificador;
+		this.denominacao = denominacao;
+	}
+}

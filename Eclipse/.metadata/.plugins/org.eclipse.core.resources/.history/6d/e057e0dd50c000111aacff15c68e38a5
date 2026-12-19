@@ -1,0 +1,11 @@
+package Abstracao;
+import java.util.Scanner;
+
+public class Questão1 {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

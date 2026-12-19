@@ -1,0 +1,10 @@
+package Revisao_prova_01;
+import br.edu.cs.poo.astros;
+
+public class Questão1 {
+
+	public class Astro{
+		
+	}
+
+}

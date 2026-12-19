@@ -1,0 +1,35 @@
+package Revisao_prova_01;
+
+public class Questão2 {
+
+	enum CabecaPeca {
+		BRANCO, PIO, DUQUE, TERNO, QUADRA, QUINA, SENA;
+		
+		static int burrinho(CabecaPeca peca) {
+			if (peca == BRANCO) {
+				return 0;
+			}
+			if (peca == PIO) {
+				return 1;
+			}
+			if(peca == DUQUE) {
+				return 2;
+			}
+			if(peca == TERNO) {
+				return 3;
+			}
+			if(peca == QUADRA) {
+				return 4;
+			}
+			if(peca == QUINA) {
+				return 5;
+			}
+			if(peca == SENA) {
+				return 6;
+			}
+			
+			return -1;
+		}
+	}
+
+}

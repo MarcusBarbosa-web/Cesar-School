@@ -1,0 +1,14 @@
+package Abstracao;
+import java.time.LocalDate;
+
+public class Pessoa {
+
+	private String nome;
+	private LocalDate data_de_nascimento;
+	private double altura;
+	
+	public static void main(String[] args) {
+		
+	}
+
+}

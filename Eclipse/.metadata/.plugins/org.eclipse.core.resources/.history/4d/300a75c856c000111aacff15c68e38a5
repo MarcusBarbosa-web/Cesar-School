@@ -1,0 +1,25 @@
+package Abstracao;
+import java.time.LocalDate;
+import java.time.Period;
+
+public class Pessoa {
+
+	private String nome;
+	private LocalDate data_de_nascimento;
+	private double altura;
+	
+	public Pessoa (String nome, LocalDate data_de_nascimento, double altura) {
+		this.nome = nome;
+		this.data_de_nascimento = data_de_nascimento;
+		this.altura = altura;
+	}
+	
+	public int calcularIdade(){
+		LocalDate hoje;
+		hoje = LocalDate.now();
+		
+		Period anos = Period.between(data_de_nascimento, hoje);
+		
+		return anos.getYears();
+	}
+}

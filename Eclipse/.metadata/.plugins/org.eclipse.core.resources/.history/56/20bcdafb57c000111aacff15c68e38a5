@@ -1,0 +1,13 @@
+package Abstracao;
+import Pessoa.java;
+import java.util.Scanner;
+
+public class Questão1 {
+
+	private static final Scanner entrada = new Scanner(System.in);
+	public static void main(String[] args) {
+		
+		
+	}
+
+}
